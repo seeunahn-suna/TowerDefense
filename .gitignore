@@ -1,0 +1,28 @@
+# Carpetas temporales de Unity y compilaciones
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Bb]uilds/
+[Bb]uild/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+.vs/
+.idea/
+.vscode/
+.vsconfig
+*.sln
+*.csproj
+*.suo
+*.user
+*.pdb
+*.opendb
+*.pidb
+*.tmp
+*.unitypackage
+.DS_Store
+Thumbs.db
+# Fuentes de Mixamo para el proyecto local
+**/Assets/MixamoLocal/
+**/Assets/MixamoLocal.meta

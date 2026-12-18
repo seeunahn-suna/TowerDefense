@@ -1,0 +1,17 @@
+OK   Cinco tipos de torre en sus bases
+OK   Bocas de disparo y cañón doble
+OK   Ruta conectada
+OK   Cambio antes de defender
+OK   Velocidad doble
+OK   Pausa
+OK   Reanudar al ritmo anterior
+OK   Oleada 1 terminada, integridad 4 de 4
+OK   Oleada 2 terminada, integridad 4 de 4
+OK   Oleada 3 terminada, integridad 2 de 4
+OK   Victoria con disposición inicial
+OK   Cinco torres disparan: Canon, Doble, Radar, Hielo, Rayo
+OK   El proyectil de hielo ralentiza
+OK   Animator reproduce Idle y Walk
+OK   Reinicio restaura la partida
+OK   Animator reproduce Attack al llegar al faro
+OK   Cuatro impactos producen derrota
